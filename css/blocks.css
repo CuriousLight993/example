@@ -1,0 +1,64 @@
+body{
+    background-color: burlywood;
+}
+p{
+    font-size: 50px;
+    color: blueviolet;
+    background-color: bisque;
+    display: block;
+}
+span{
+    color: darkviolet;
+    border: dotted 2px red;
+    display: inline;
+}
+li{
+    background-color: gold;
+    display: inline-block;
+    font-size: 24px;
+    padding: 5px 10px;
+    color: goldenrod;
+}
+li:hover{
+    color: indigo;
+    background-color: lemonchiffon;
+}
+ul{
+    list-style: none;
+}
+#d1{
+    background-color: rgb(120, 23, 145);
+    display: block;
+    font-size: 50px;
+    color: rgb(255, 245, 130);
+    width: 500px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-width: 30px;
+    border-style: double;
+    border-color: blueviolet fuchsia purple darkorchid;
+    border-radius: 5% 10% 15% 20%;
+}
+#d2{
+    background-color: rgb(255, 184, 158);
+    font-size: 50px;
+    color: rgb(213, 95, 48);
+    width: 600px;
+    height: 800px;
+    margin-top: 50px;
+    border-width: 30px;
+    border-style: ridge none;
+    border-color: crimson;
+}
+#d3,#d4{
+    background-color: rgb(255, 184, 158);
+    font-size: 50px;
+    color: rgb(213, 95, 48);
+    width: 800px;
+    height: 200px;
+    margin: 50px;
+    padding: 50px;
+    
+}

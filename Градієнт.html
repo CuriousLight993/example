@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Градієнт</title>
+    <style>
+        body{
+            background-color: burlywood;
+        }
+        p{
+            color: darkgoldenrod;
+            font-size: 1in;
+            background: linear-gradient(to left, rgb(159, 123, 15), yellow, red, coral );
+        }
+        div{
+            width: 300px;
+            height: 300px;
+            margin: 30px;
+            float: left;
+        }
+    </style>
+</head>
+<body>
+  <p>Ми вивчаємо градієнт</p>  
+  <div style="background: linear-gradient(yellow, orange);"></div>
+  <div style="background: linear-gradient(to right, yellow, orange);"></div>
+  <div style="background: linear-gradient(45deg, yellow, orange);"></div>
+  <div style="background: linear-gradient(225deg, yellow, orange);"></div>
+  <div style="background: linear-gradient(45deg, yellow,25%, orange 75%);"></div>
+  <div style="background: linear-gradient(45deg, yellow,50%, orange 50%);"></div>
+  <div style="background: linear-gradient(rgb(255, 0, 0) 0% 25%, rgb(25, 0, 255) 25% 50%, yellow 50% 75%, darkgreen 75%); width: 450px;"></div>
+</body>
+</html>

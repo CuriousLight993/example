@@ -1,0 +1,82 @@
+body{
+    background-color: bisque;
+}
+header{
+    background-color: green;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav,aside{
+    background-color: rgb(152, 220, 92);
+    width: 20%;
+    float: left;
+}
+main{
+    background-color: crimson;
+    width: 60%;
+    float: left;
+}
+h2{
+    text-align: center;
+}
+article{
+    margin: 10px;
+    text-align: justify;
+    border: dashed 5px goldenrod;
+}
+footer{
+    background-color: goldenrod;
+    clear: both;
+   
+}
+.bgvideo{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bgvideo video{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+}
+h1{
+    z-index: 2;
+    color: gold;
+}
+.kk {
+    box-shadow:inset 0px 1px 0px 0px #f9eca0;
+    background:linear-gradient(to bottom, #f0c911 5%, #f2ab1e 100%);
+    background-color:#f0c911;
+    border-radius:42px;
+    border:1px solid #e65f44;
+    display:inline-block;
+    cursor:pointer;
+    color:#c92200;
+    font-family:Verdana;
+    font-size:24px;
+    font-weight:bold;
+    padding:6px 24px;
+    text-decoration:none;
+    width: 80%;
+    margin: 8px;
+}
+.kk:hover {
+    background:linear-gradient(to bottom, #f2ab1e 5%, #f0c911 100%);
+    background-color:#f2ab1e;
+}
+.kk:active {
+    position:relative;
+    top:1px;
+}
+.mc{
+    width: 33%;
+    display: inline-block;
+}
